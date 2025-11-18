@@ -1,0 +1,8 @@
+{
+  "name": "Digital Ghost Detector",
+  "description": "An AI-powered tool to detect if a person is being secretly fed answers by another AI during a conversation. It analyzes gaze, cadence, and linguistics to identify subtle artifacts of AI-augmented communication.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
